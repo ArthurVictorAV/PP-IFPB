@@ -1,0 +1,79 @@
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    padding: 24px 16px;
+    font-family: Arial, sans-serif;
+    color: #293a2c;
+    background: #edf2e6;
+}
+.centerContent {
+    width: 100%;
+    max-width: 580px;
+    margin: 0 auto;
+    padding: 28px;
+    text-align: center;
+    background: #fffdf6;
+    border: 1px solid #d6dfc9;
+    border-radius: 20px;
+}
+h1 { margin: 10px 0; font-size: 28px; }
+header p:last-child { color: #596454; font-size: 14px; }
+.mascote { margin: 22px 0 18px; }
+.tempo { display: block; font-size: 13px; color: #596454; }
+#monkeyFace { display: block; margin: 12px auto 0; object-fit: contain; }
+h2 { margin: 6px 0; font-size: 22px; }
+#dica { min-height: 34px; margin: 8px 0 0; font-size: 13px; line-height: 1.4; }
+.statusLabel { display: flex; justify-content: space-between; font-size: 14px; font-weight: bold; }
+progress {
+    display: block;
+    width: 100%;
+    height: 18px;
+    margin: 7px 0 13px;
+    border: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #e6e8dd;
+    accent-color: #4e7d46;
+}
+progress::-webkit-progress-bar { background: #e6e8dd; }
+progress::-webkit-progress-value { background: #4e7d46; border-radius: 10px; }
+progress::-moz-progress-bar { background: #4e7d46; border-radius: 10px; }
+#energiaBar { accent-color: #ae7418; }
+#energiaBar::-webkit-progress-value { background: #ae7418; }
+#energiaBar::-moz-progress-bar { background: #ae7418; }
+#felicidadeBar { accent-color: #387d90; }
+#felicidadeBar::-webkit-progress-value { background: #387d90; }
+#felicidadeBar::-moz-progress-bar { background: #387d90; }
+.efeito { min-height: 32px; margin: 18px 0 12px; font-size: 13px; line-height: 1.5; }
+.actions { display: flex; gap: 8px; }
+button { font: inherit; cursor: pointer; }
+.buttonStyle {
+    flex: 1;
+    padding: 12px 5px;
+    color: white;
+    background: #385e32;
+    border: 0;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: bold;
+}
+small { display: block; margin-top: 6px; font-size: 11px; font-weight: normal; }
+.buttonStyle:hover { background: #294924; }
+.buttonStyle.danger { background: #9a392b; }
+.buttonStyle.danger:hover { background: #76271d; }
+button:focus-visible { outline: 3px solid #ae7418; outline-offset: 3px; }
+button:disabled { opacity: 0.45; cursor: not-allowed; }
+.rules { margin: 18px 0; font-size: 12px; line-height: 1.7; color: #596454; }
+.restart { background: transparent; border: 1px solid #86917d; border-radius: 8px; padding: 9px 18px; font-size: 13px; color: #293a2c; }
+.gameOver { padding: 12px; color: #802817; background: #ffe9df; border-radius: 8px; font-weight: bold; }
+.dificuldade { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 18px; font-size: 14px; font-weight: bold; }
+.dificuldade select { font: inherit; padding: 6px 10px; border: 1px solid #86917d; border-radius: 8px; background: #fff; color: #293a2c; }
+.historicoBox { margin: 6px 0 18px; text-align: left; }
+.historicoBox h3 { margin: 0 0 6px; font-size: 13px; color: #596454; }
+#historico { min-height: 20px; margin: 0; padding-left: 20px; font-size: 12px; line-height: 1.6; color: #596454; }
+@media (max-width: 400px) {
+    body { padding: 12px; }
+    .centerContent { padding: 20px 14px; }
+    h1 { font-size: 24px; }
+    .actions { flex-direction: column; }
+}

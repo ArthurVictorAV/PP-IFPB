@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caco</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <main class="centerContent">
+        <header>
+            <h1>Caco</h1>
+            <p>Comida, descanso e brincadeira para viver bem.</p>
+        </header>
+
+        <section class="mascote" aria-label="Estado do mascote">
+            <span class="tempo">Tempo de vida: <strong id="tempo">0 s</strong></span>
+            <img id="monkeyFace" src="images/monkey.png" width="190" height="190" alt="Caco feliz">
+            <h2 id="humorTexto">Feliz</h2>
+            <p id="dica" aria-live="polite"></p>
+        </section>
+
+        <section class="status" aria-label="Barras de status">
+            <div class="statusLabel"><label for="monkeyLifeBar">Vida</label><span id="monkeyLifePercent">100%</span></div>
+            <progress id="monkeyLifeBar" max="100" value="100">Vida</progress>
+            <div class="statusLabel"><label for="energiaBar">Energia</label><span id="energiaPercent">100%</span></div>
+            <progress id="energiaBar" max="100" value="100">Energia</progress>
+            <div class="statusLabel"><label for="felicidadeBar">Felicidade</label><span id="felicidadePercent">100%</span></div>
+            <progress id="felicidadeBar" max="100" value="100">Felicidade</progress>
+        </section>
+
+        <p id="efeito" class="efeito" aria-live="polite"></p>
+        <p id="gameOver" class="gameOver" role="alert" hidden>Game Over! A vida chegou a zero.</p>
+
+        <div class="actions">
+            <button class="buttonStyle" data-acao="alimentar">Alimentar <small>+25 vida</small></button>
+            <button class="buttonStyle" data-acao="brincar">Brincar <small>conforme o humor</small></button>
+            <button class="buttonStyle" data-acao="descansar">Descansar <small>+30 energia</small></button>
+            <button class="buttonStyle danger" data-acao="bater">Bater <small>-25 vida</small></button>
+        </div>
+
+        <div class="dificuldade">
+            <label for="dificuldade">Dificuldade</label>
+            <select id="dificuldade">
+                <option value="facil">Fácil</option>
+                <option value="normal" selected>Normal</option>
+                <option value="dificil">Difícil</option>
+            </select>
+        </div>
+        <p id="regras" class="rules"></p>
+        <p class="rules">Bater tira 25 de vida. Apenas a vida em zero encerra o jogo.</p>
+
+        <section class="historicoBox" aria-label="Histórico de ações">
+            <h3>Últimas ações</h3>
+            <ul id="historico"></ul>
+        </section>
+
+        <button id="restartButton" class="restart">Reiniciar jogo</button>
+    </main>
+    <script src="js/PerdaVida.js"></script>
+    <script src="js/Estrategias.js"></script>
+    <script src="js/Estados.js"></script>
+    <script src="js/Monkey.js"></script>
+    <script src="js/Comandos.js"></script>
+    <script src="js/Fabricas.js"></script>
+    <script src="js/SoundManager.js"></script>
+    <script src="js/InterfaceManager.js"></script>
+    <script src="js/CacoFacade.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
